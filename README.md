@@ -161,8 +161,4 @@ The backend exports saved weather request records in JSON, CSV, and PDF formats.
 
 This app includes an About section describing Product Manager Accelerator and explains that the project was created for the AI Engineer Intern technical assessment.
 
-## Final Submission Notes
-
-- Keep `.env` files out of GitHub.
-- Make the GitHub repository public or invite the requested collaborators if private.
-- Include a short demo video that shows the app, code, CRUD flow, and exports.
+CRUD flow, and exports.
