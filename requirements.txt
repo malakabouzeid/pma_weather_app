@@ -1,0 +1,25 @@
+Frontend:
+- react
+- react-dom
+- react-router-dom
+- axios
+- leaflet
+- react-leaflet
+- lucide-react
+- vite
+
+Backend:
+- express
+- mongoose
+- dotenv
+- cors
+- axios
+- express-validator
+- json2csv
+- pdfkit
+- nodemon
+
+Install commands:
+- npm install --prefix frontend
+- npm install --prefix backend
+- npm run install:all
